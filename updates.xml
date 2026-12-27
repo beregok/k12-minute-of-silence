@@ -6,6 +6,6 @@
       codebase='https://raw.githubusercontent.com/beregok/k12-minute-of-silence/refs/heads/main/k12-minute-of-silence.crx'
       version='1.1.0'
       prodversionmin='110.0.0.0'
-      hash_sha256='f4e9d1c57e5a61435dc266ba380b601df2340121d8391ef57c8c4a0e1b37d21a' />
+      hash_sha256='22ccdf70c5cb95ab3befcf25e01afea59d726327eb99d9568be957eb352812bb' />
   </app>
 </gupdate>
